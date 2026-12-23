@@ -1,6 +1,5 @@
 # Aryan Joshi
-
-**Headline:** Computer Science Engineering Student (IoT, Cybersecurity & Blockchain) | C, C++, Java, Python
+ Computer Science Engineering Student (IoT, Cybersecurity & Blockchain) | C, C++, Java, Python
 
 ## About
 
