@@ -35,7 +35,7 @@ I study Computer Science (IoT, Cybersecurity & Blockchain) at D.J. Sanghvi Colle
 
 ### And what on earth do we cook today?
 
-**Fickle** is a cooking companion that finds meals to fit your taste, your kitchen and your day.
+I built **Fickle**, a cooking companion that finds meals to fit your taste, your kitchen and your day.
 
 **[Peek at it](https://cookfickle.vercel.app)** (you'll need to sign in; the code is private)
 
