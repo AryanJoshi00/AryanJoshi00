@@ -17,7 +17,7 @@ I study Computer Science (IoT, Cybersecurity & Blockchain) at D.J. Sanghvi Colle
 
 ### Can you trace a herb back to the farm it came from?
 
-**RootStory** follows an Ayurvedic product from farm to shelf: scan a QR code, see its journey on a map, check its lab results and any recalls. A team project for Smart India Hackathon 2025, where I worked on the React web app and its UI/UX. The demo runs on sample data (try the code `A123XY`).
+**RootStory** follows an Ayurvedic product from farm to shelf: scan a QR code, see its journey on a map, check its lab results and any recalls. A team project for Smart India Hackathon 2025, where I worked on the React web app and its UI/UX. It is a front-end prototype running on mock data, with no real blockchain or AI verification behind it yet (try the code `A123XY`).
 
 **[Try it](https://rootstory-runtimeterrors.vercel.app)** · [Read the code](https://github.com/AryanJoshi00/rootstory)
 
