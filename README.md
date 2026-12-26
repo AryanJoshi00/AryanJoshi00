@@ -37,7 +37,7 @@ I study Computer Science (IoT, Cybersecurity & Blockchain) at D.J. Sanghvi Colle
 
 I built **Fickle**, a cooking companion that finds meals to fit your taste, your kitchen and your day.
 
-**[Peek at it](https://cookfickle.vercel.app)** (you'll need to sign in; the code is private)
+**[Peek at it](https://cookfickle.vercel.app)** (you'll need to sign in) · [Read the code](https://github.com/AryanJoshi00/Fikle)
 
 <br>
 
