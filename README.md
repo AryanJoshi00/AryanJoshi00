@@ -1,24 +1,58 @@
-# Aryan Joshi
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Aryan Joshi, just a curious kid">
+</picture>
 
-Computer Science Engineering student (IoT, Cybersecurity & Blockchain) at D.J. Sanghvi College of Engineering, Mumbai.
+I study Computer Science (IoT, Cybersecurity & Blockchain) at D.J. Sanghvi College of Engineering in Mumbai. I usually start with a question I can't put down, and build until I have something that answers it. Here are a few of those questions.
 
-## Skills
+<br>
 
-**Languages:** C, C++, Java, Python &nbsp;|&nbsp; **Focus areas:** IoT Systems, Cybersecurity, Blockchain Technology &nbsp;|&nbsp; **Core CS:** Data Structures & Algorithms, OOP, Databases
+### Can software tell when you're about to forget something?
 
-## Projects
+**Remem** is a revision scheduler. It estimates what you know, predicts when it will slip, and tells you what to revise today. I ran it as a small randomised pilot, comparing it against SM-2 and a fixed three-day gap.
 
-| Project | Description | Tech |
-|---|---|---|
-| [BFE-advancedCRM](https://github.com/AryanJoshi00/BFE-advancedCRM) | Educational blockchain ledger for enterprise records — SHA-256 hash chain, Merkle proofs, proof-of-work, and a tamper-detection lab with a Flask + JS dashboard. | HTML |
-| [SIH-RootStoy](https://github.com/AryanJoshi00/SIH-RootStoy) | Blockchain-powered herbal traceability system for the Ayurvedic supply chain, with AI verification, QR codes, SMS support, and heatmaps. | JavaScript |
-| [cookie-cats-ab-test](https://github.com/AryanJoshi00/cookie-cats-ab-test) | A/B test analysis on 90k+ mobile game players using MySQL, Python and Power BI to evaluate retention impact of gate placement. | Python |
-| [Insurance-Premium-and-Payout-KPI](https://github.com/AryanJoshi00/Insurance-Premium-and-Payout-KPI) | Power BI dashboard analyzing 9,945 insurance policies across premium distribution, sales agent performance, and regional trends. | Power BI |
-| [Draftzi2.0](https://github.com/AryanJoshi00/Draftzi2.0) | A legal AI platform, built as a college mini project for the Web Application Development Lab course. | JavaScript |
-| [pwd-strength-analyzer](https://github.com/AryanJoshi00/pwd-strength-analyzer) | Python static-analysis tool that evaluates password strength against security best practices. | Python |
-| [File-and-Furious](https://github.com/AryanJoshi00/File-and-Furious) | Web app for uploading, sharing, and editing files with permission management and change tracking. | JavaScript |
-| [DocXtract](https://github.com/AryanJoshi00/DocXtract) | Document intelligence tool. | — |
+**[Try it](https://130-210-35-179.sslip.io/#/login)** · [Read the code](https://github.com/AryanJoshi00/remem)
 
-## Contact
+> The pilot is over, and you're welcome to look around. Username `tester`, password `test@123`.
 
-[LinkedIn](https://linkedin.com/in/aryan-joshi-083321285)
+### Can you trace a herb back to the farm it came from?
+
+**RootStory** follows an Ayurvedic product from farm to shelf: scan a QR code, see its journey on a map, check its lab results and any recalls. A team project for Smart India Hackathon 2025, where I worked on the React web app and its UI/UX. The demo runs on sample data (try the code `A123XY`).
+
+**[Try it](https://rootstory-runtimeterrors.vercel.app)** · [Read the code](https://github.com/AryanJoshi00/rootstory)
+
+### Can a legal document start as a few plain questions?
+
+**Draftzi** asks you for the details of an NDA, rent agreement or employment contract one question at a time, instead of handing you a blank page. It's a front-end prototype, so what you enter stays in your browser.
+
+**[Try it](https://draftziwadl.vercel.app)** · [Read the code](https://github.com/AryanJoshi00/draftzi)
+
+### What should a storytelling community feel like online?
+
+**The Story Tribe** runs storytelling workshops. I designed the UI/UX of its website: the workshops, the books, and the founder's own story.
+
+**[Visit it](https://www.thestorytribe.in)** · [Read the code](https://github.com/AryanJoshi00/the-story-tribe)
+
+### And what on earth do we cook today?
+
+**Fickle** is a cooking companion that finds meals to fit your taste, your kitchen and your day.
+
+**[Peek at it](https://cookfickle.vercel.app)** (you'll need to sign in; the code is private)
+
+<br>
+
+<details>
+<summary><b>Smaller rabbit holes</b></summary>
+
+<br>
+
+- **Does moving a game's first gate change whether players come back?** It did: across 90,189 players, moving it from level 30 to 40 lowered day-7 retention from 19.02% to 18.20% (p = 0.0016). [cookie-cats-ab-test](https://github.com/AryanJoshi00/cookie-cats-ab-test)
+- **What do 9,945 insurance policies look like on one screen?** A Power BI dashboard of premiums, sales agents and regions. [insurance-kpi-dashboard](https://github.com/AryanJoshi00/insurance-kpi-dashboard)
+- **Can you edit a ledger without getting caught?** A small educational blockchain with a lab for tampering with it. [blockchain-ledger-lab](https://github.com/AryanJoshi00/blockchain-ledger-lab)
+- **Is that password any good?** A command-line checker that says what's weak about it. [pwd-strength-analyzer](https://github.com/AryanJoshi00/pwd-strength-analyzer)
+
+</details>
+
+<br>
+
+If one of these questions bugs you too, [say hello on LinkedIn](https://linkedin.com/in/aryan-joshi-083321285).
