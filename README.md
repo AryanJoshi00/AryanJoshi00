@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Aryan Joshi, just a curious kid">
+  <img src="assets/header-light.svg" width="100%" alt="Aryan Joshi. To Infinity and Beyond.">
 </picture>
 
 I study Computer Science (IoT, Cybersecurity & Blockchain) at D.J. Sanghvi College of Engineering in Mumbai. I usually start with a question I can't put down, and build until I have something that answers it. Here are a few of those questions.
